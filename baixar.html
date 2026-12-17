@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baixar o Coach LoL — Guia de LoL</title>
+  <meta name="description" content="Coach LoL: programa leve para Windows que recomenda o campeão na seleção e mostra a build durante a partida.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=15">
+  <style>
+    .baixar-hero { display: grid; gap: 18px; padding: 34px 0 10px; }
+    .baixar-hero h1 { margin: 0; }
+    .baixar-botoes { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .baixar-botoes .btn.prim { font-size: 17px; padding: 14px 22px; }
+    .peq { color: var(--txt-3); font-size: 14px; }
+    ol.passos li { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="index.html#/"><span class="marca-sim">C</span><span class="marca-txt">COACH LOL<small>PARA WINDOWS</small></span></a>
+      <nav class="nav"><a href="index.html#/">Voltar ao guia</a></nav>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    <section class="baixar-hero">
+      <span class="rotulo">Programa para o PC · grátis</span>
+      <h1>Coach LoL: o guia na hora do pick.</h1>
+      <p class="lead">Na seleção de campeões, uma janela pequena e transparente mostra <strong>qual campeão escolher</strong> entre os do guia (Zed, Yone, Vex, Diana e Hwei) e os que você mais joga, por quê, o seu win rate com ele e o link para a ficha da matchup. Na partida, a <strong>build</strong> fica numa aba do lado direito, que abre e fecha com <strong>Ctrl+Shift+B</strong>.</p>
+      <div class="baixar-botoes">
+        <a class="btn prim" id="link-baixar" href="Instalar-CoachLoL.exe" download>Baixar o Coach LoL (Windows, ~10 MB)</a>
+        <a class="btn" href="index.html#/">Ver o guia no navegador</a>
+      </div>
+      <p class="peq">Versão 1.0.0 · Windows 10 ou 11 · precisa do cliente do League of Legends instalado.</p>
+      <p class="peq">Algum antivírus pode desconfiar de programa novo sem assinatura. Para conferir que o arquivo é o original, compare o código SHA-256: <code id="sha">973cf25bc35302c8d3614e1e87623bc49aeccb6b6d59374c9d64fab40a32622b</code>.</p>
+    </section>
+
+    <h2>Como instalar</h2>
+    <div class="card"><ol class="passos">
+      <li>Baixe o arquivo <strong>Instalar-CoachLoL.exe</strong> e abra.</li>
+      <li>Se o Windows mostrar "O Windows protegeu o computador", clique em <strong>Mais informações → Executar assim mesmo</strong>. O aviso aparece porque o programa é novo e não tem assinatura paga; ele não pede senha de administrador.</li>
+      <li>Escolha se quer atalho na área de trabalho e se ele abre junto com o Windows.</li>
+      <li>Pronto: o programa fica no menu Iniciar como <strong>Coach LoL</strong>. Não precisa rodar o instalador de novo.</li>
+    </ol></div>
+
+    <h2>Como usar</h2>
+    <div class="grade g3">
+      <div class="card"><span class="rotulo">Seleção de campeões</span><p style="margin:0">A janela aparece sozinha. Ela lê os picks e bans, a sua maestria e o seu histórico, e sugere o melhor campeão para a partida, entre os do guia e os que você mais joga, com os motivos. Campeão do guia que você nunca jogou aparece só como opção para aprender.</p></div>
+      <div class="card"><span class="rotulo">Partida</span><p style="margin:0">Só a build e os pontos de atenção contra o time deles. <strong>Ctrl+Shift+B</strong> abre e fecha. No jogo, use o modo de vídeo <strong>Sem bordas</strong> (Configurações → Vídeo → Modo de janela): em Tela cheia, a janela do Coach não aparece.</p></div>
+      <div class="card"><span class="rotulo">Guia completo</span><p style="margin:0">O botão <strong>Guia</strong> abre este site dentro do seu PC, mesmo sem internet: kit, runas, combos e a ficha de cada matchup.</p></div>
+    </div>
+
+    <h2>Segue as regras da Riot?</h2>
+    <div class="card"><p style="margin:0 0 8px">O Coach foi feito para seguir as regras da Riot para programas de terceiros. Mas é um programa de fã, <strong>não aprovado pela Riot</strong>: use por sua conta.</p><ul>
+      <li>O Coach só usa as interfaces oficiais e locais que a Riot deixa abertas: a do cliente (seleção de campeões, histórico e maestria) e a de dados ao vivo da partida.</li>
+      <li><strong>Não lê a memória do jogo</strong>, não mexe em arquivos do LoL e não automatiza nada.</li>
+      <li>Durante a partida, mostra só informação fixa (build e dicas). <strong>Não tem timer</strong> de feitiço, de jungle nem de recarga, e não revela nada escondido.</li>
+    </ul></div>
+
+    <h2>Desinstalar</h2>
+    <div class="card"><p style="margin:0">Configurações do Windows → Aplicativos → <strong>Coach LoL</strong> → Desinstalar. Ou pelo atalho "Desinstalar Coach LoL" no menu Iniciar.</p></div>
+  </main>
+
+  <footer class="rodape">
+    <p class="mini">O Guia de LoL e o Coach LoL não são endossados pela Riot Games e não refletem a opinião da Riot Games nem de ninguém oficialmente envolvido na produção ou gestão das propriedades da Riot Games. Riot Games e todas as propriedades associadas são marcas comerciais ou marcas registradas da Riot Games, Inc.</p>
+  </footer>
+</body>
+</html>

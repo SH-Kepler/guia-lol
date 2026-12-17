@@ -1,0 +1,461 @@
+/* Vex mid: fichas Muito fácil e Fácil. Win rate: Lolalytics, Emerald+, 26.24, mid contra mid. */
+window.VEX_MU = window.VEX_MU || [];
+window.VEX_MU.push(
+
+/* ---------- Muito fácil ---------- */
+{ id: 'kassadin', nome: 'Kassadin', dd: 'Kassadin', dif: 1, wr: 60.1, jogos: 624, tipo: 'Assassino de escala',
+  resumo: 'Kassadin é fraco antes do 6 e depois vive de blink (R). Cada R perto de você marca ele com Gloom.',
+  cuidado: [
+    '[Q]: escudo mágico para ele; interrompe o que você estiver canalizando.',
+    '[R] (Riftwalk): blink. Usado várias vezes, o dano cresce.',
+    'Ele escala muito: com 3 itens no late, ele fica perigoso.'],
+  jogar: [
+    'Pressione no lvl 1–5: troque com E → Q sempre que ele for pegar minion.',
+    'Depois do 6, cada R dele perto de você o marca: W com o Doom dá medo e explode a marca.',
+    'Chame o jungler cedo: ele não tem fuga antes do 6.',
+    'Feche o jogo antes dos 3 itens dele.'],
+  janela: 'Antes do **lvl 6** dele, e logo depois que ele usar o R para entrar.',
+  cedo: { seq: 'E → Q → AA', obs: 'Ele não troca de volta no começo.' },
+  combo: { seq: 'ele dá R em você → W → Q → R → R → Ignite', obs: 'O R dele perto de você marca ele: a sua W ou o Q explode. Deixe ele vir.' },
+  runas: 'Eletrocutar + Ignite. Build padrão.' },
+
+{ id: 'sylas', nome: 'Sylas', dd: 'Sylas', dif: 1, wr: 59.8, jogos: 1705, tipo: 'Lutador AP',
+  resumo: 'Sylas vive de dash (E e W) e rouba o seu R. Com o Doom pronto, ele entra e leva medo.',
+  cuidado: [
+    '[E]: dash e corrente que te puxa até ele.',
+    '[W]: salta em você e cura mais quanto menos vida ele tiver.',
+    '[R]: rouba o seu R. Com ele, Sylas avança até alguém marcado.*'],
+  jogar: [
+    'Deixe ele entrar com o E: o dash marca ele com Gloom.',
+    'W com o Doom quando ele chegar: medo + escudo contra o dano dele.',
+    'Morellonomicon se ele estiver curando muito.',
+    'Lute quando o E dele estiver em recarga.'],
+  janela: 'Com o **E** dele em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Lvl 1–3: ele quer trocar perto, você troca de longe.' },
+  combo: { seq: 'ele entra com E → W (Doom) → Q → R → R', obs: 'Medo no meio do all-in dele vira a luta.' },
+  runas: 'Eletrocutar + Ignite. Morellonomicon se ele curar muito.' },
+
+{ id: 'akali', nome: 'Akali', dd: 'Akali', dif: 1, wr: 59.2, jogos: 2074, tipo: 'Assassina AP',
+  resumo: 'Akali tem 3 dashes e a névoa. Cada dash marca ela, e a W e o medo acertam mesmo dentro da névoa.',
+  cuidado: [
+    '[W] (névoa): ela fica invisível e mais rápida.',
+    '[E]: shuriken e dash até você.',
+    '[R]: dois dashes; o segundo dá mais dano quanto menos vida você tiver.'],
+  jogar: [
+    'A W acerta em volta de você: se ela entrar na névoa perto de você, use a W.',
+    'Guarde o Doom para quando ela der o E ou o R.',
+    'Zhonya cedo se ela estiver à frente.',
+    'Fique atrás dos minions contra o E (shuriken).'],
+  janela: 'Com o **E** dela em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Troque quando ela for pegar minion com o Q.' },
+  combo: { seq: 'ela usa o R → W (Doom) → Q → R → R', obs: 'Medo no primeiro dash do R dela.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s cedo se ela estiver forte.' },
+
+{ id: 'leblanc', nome: 'LeBlanc', dd: 'Leblanc', dif: 1, wr: 58.4, jogos: 2280, tipo: 'Assassina AP',
+  resumo: 'LeBlanc pula em você com a W e volta. O pulo marca ela com Gloom e o Doom pune a volta.',
+  cuidado: [
+    '[W]: dash em área; ela pode voltar para o lugar de onde saiu.',
+    '[E]: corrente que te **prende** se você não sair do alcance.',
+    '[R]: repete a última habilidade dela.'],
+  jogar: [
+    'Quando ela der a W, o Q pega ela marcada (o Q explode o Gloom).',
+    'Com o Doom pronto, a W dá medo e ela não completa o combo.',
+    'Banshee\'s Veil bloqueia a corrente (E).',
+    'Saia da corrente andando para longe.'],
+  janela: 'Com a **W** dela em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Lvl 2–3 ela troca W → Q: guarde a sua W para isso.' },
+  combo: { seq: 'ela entra com W → W (Doom) → Q → R → R', obs: 'Ela tem pouca vida: o R mata.' },
+  runas: 'Eletrocutar + Ignite. Banshee\'s Veil.' },
+
+{ id: 'pantheon', nome: 'Pantheon', dd: 'Pantheon', dif: 1, wr: 58.3, jogos: 127, tipo: 'Lutador de early',
+  resumo: 'Pantheon pula em você com o stun da W. O pulo marca ele, e o Doom responde.',
+  alerta: '**Só 127 partidas.** Leia a cor com cuidado.',
+  cuidado: [
+    '[W]: salto com **stun** de ponto e clique.',
+    '[Q]: lança de longe.',
+    '[E]: escudo que bloqueia dano **da frente**.'],
+  jogar: [
+    'Fique fora do alcance da W no lvl 1–3.',
+    'Quando ele pular, W com o Doom: medo nele.',
+    'Não gaste o Q no escudo (E) dele: espere acabar.',
+    'Depois do 6, cuidado com o R dele no seu bot e no seu mid.'],
+  janela: 'Com a **W** dele em recarga.',
+  cedo: { seq: 'E → Q', obs: 'Troque de longe; deixe ele vir.' },
+  combo: { seq: 'ele pula → W (Doom) → Q → R → R', obs: 'Mire por trás ou ao lado do escudo.' },
+  runas: 'Eletrocutar + Ignite.' },
+
+{ id: 'yone', nome: 'Yone', dd: 'Yone', dif: 1, wr: 58.1, jogos: 1795, tipo: 'Lutador AD',
+  resumo: 'O Yone entra com Q3, E e R: tudo dash. Com o Doom pronto, ele leva medo toda vez.',
+  cuidado: [
+    '[Q3]: dash com **arremesso**.',
+    '[E]: sai do corpo e volta depois.',
+    '[R]: avança, **arremessa** e puxa.'],
+  jogar: [
+    'Com o Q3 dele pronto, fique longe e guarde a W.',
+    'Quando ele entrar com o E, a W com o Doom dá medo e explode a marca.',
+    'Zhonya contra o R dele.',
+    'Ele precisa de 2 itens: pressione cedo.'],
+  janela: 'Com o **Q3** e o **E** dele em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Ele é fraco contra mago no lvl 1–2.' },
+  combo: { seq: 'ele entra com E → W (Doom) → Q → R → R', obs: 'Se ele voltar para o corpo, o R alcança.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s.' },
+
+{ id: 'ezreal', nome: 'Ezreal', dd: 'Ezreal', dif: 1, wr: 58.0, jogos: 986, tipo: 'Atirador',
+  resumo: 'Ezreal mid te pokeia e foge com o blink (E). O blink perto de você marca ele.',
+  cuidado: [
+    '[Q]: poke de longe. Fique atrás dos minions.',
+    '[E]: blink para fugir ou entrar.',
+    '[R]: dano global para finalizar.'],
+  jogar: [
+    'Ele usa o E para entrar: W com o Doom e Q.',
+    'E → Q na wave quando ele for pegar farm.',
+    'Ele tem pouca vida: o R mata depois do 6.',
+    'Não troque de Q com ele: o Q dele volta muito mais rápido.'],
+  janela: 'Com o **E** (blink) em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Lute perto da wave, onde o Q dele bate em minion.' },
+  combo: { seq: 'E dele fora → E → Q → R → R → Ignite', obs: 'Sem o blink, ele não foge.' },
+  runas: 'Eletrocutar + Ignite.' },
+
+{ id: 'akshan', nome: 'Akshan', dd: 'Akshan', dif: 1, wr: 56.9, jogos: 895, tipo: 'Atirador',
+  resumo: 'Akshan troca com autos e balança com o gancho (E). O balanço marca ele.',
+  cuidado: [
+    '[E]: gancho para balançar e atirar. É a fuga e o engage dele.',
+    'Passivo: o terceiro golpe dá dano extra e escudo para ele.',
+    '[R]: tiros carregados para finalizar.'],
+  jogar: [
+    'Quando ele balançar com o E, a W e o Q pegam ele marcado.',
+    'O medo do Doom corta o balanço.',
+    'Troque quando o E dele estiver em recarga.',
+    'Zhonya contra o R dele.'],
+  janela: 'Com o **E** (gancho) em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Ele ganha troca de autos: use habilidades.' },
+  combo: { seq: 'E dele fora → E → Q → R → R', obs: 'Kill com Ignite.' },
+  runas: 'Eletrocutar + Ignite.' },
+
+{ id: 'irelia', nome: 'Irelia', dd: 'Irelia', dif: 1, wr: 56.1, jogos: 745, tipo: 'Lutadora',
+  resumo: 'Irelia salta nos minions e em você com o Q. Cada salto perto de você marca ela.',
+  cuidado: [
+    '[Q]: salta em você e nos minions com pouca vida.',
+    '[E]: **stun** entre as duas lâminas.',
+    '[W]: reduz o dano que ela toma.'],
+  jogar: [
+    'Não deixe minions com pouca vida perto de você: ela usa para entrar.',
+    'Quando ela saltar em você, W com o Doom: medo.',
+    'Desvie das lâminas do E.',
+    'Zhonya contra o all-in dela.'],
+  janela: 'Com o **E (stun)** em recarga.',
+  cedo: { seq: 'E → Q', obs: 'Troque de longe: perto, ela ganha.' },
+  combo: { seq: 'ela entra → W (Doom) → Q → R → R', obs: 'Medo antes de ela acumular o passivo.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s.' },
+
+{ id: 'katarina', nome: 'Katarina', dd: 'Katarina', dif: 1, wr: 55.8, jogos: 1767, tipo: 'Assassina AP',
+  resumo: 'Katarina pula com o E em você e nas adagas. O medo também **interrompe o R** dela.',
+  cuidado: [
+    '[E]: blink até você, um aliado ou uma adaga.',
+    'Adagas no chão: ela pega e dá dano em área.',
+    '[R]: gira lançando facas. É canalizado.'],
+  jogar: [
+    'Fique longe das adagas no chão.',
+    'Quando ela der o R, use a W com o Doom: o medo para o giro.*',
+    'Ignite ou Morellonomicon reduzem a cura dela.',
+    'Zhonya contra o R dela.'],
+  janela: 'Com o **E** dela em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Ela é fraca no lvl 1–2.' },
+  combo: { seq: 'ela entra com E → W (Doom) → Q → R → R', obs: 'Medo no R dela = ela não faz dano.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s.' },
+
+{ id: 'jayce', nome: 'Jayce', dd: 'Jayce', dif: 1, wr: 55.7, jogos: 115, tipo: 'Lutador de longe',
+  resumo: 'Jayce te pokeia com o canhão e pula com o martelo. O pulo marca ele.',
+  alerta: '**Só 115 partidas.** Lane de poke: trate como Equilibrada.',
+  cuidado: [
+    '**Canhão**: Q pelo portal (E) com muito dano de longe.',
+    '**Martelo** [Q]: salta em você.',
+    '**Martelo** [E]: te empurra para longe.'],
+  jogar: [
+    'Fique atrás dos minions contra o canhão.',
+    'Quando ele pular com o martelo, W com o Doom.',
+    'Ele tem pouca vida: o R mata depois do 6.',
+    'Não troque de longe com ele: o canhão tem mais alcance.'],
+  janela: 'Com o **Q do martelo** em recarga.',
+  cedo: { seq: 'E → Q', obs: 'Fique atrás dos minions.' },
+  combo: { seq: 'ele pula → W (Doom) → Q → R → R', obs: 'Kill com Ignite.' },
+  runas: 'Eletrocutar + Ignite.' },
+
+{ id: 'qiyana', nome: 'Qiyana', dd: 'Qiyana', dif: 1, wr: 55.1, jogos: 452, tipo: 'Assassina AD',
+  resumo: 'Qiyana entra com o E (dash) e usa o R perto de paredes. O dash marca ela.',
+  cuidado: [
+    '[E]: dash até você.',
+    '[R]: te empurra; se você bater em parede, **atordoa**.',
+    '[Q] com o elemento de água: **raiz** curta.'],
+  jogar: [
+    'Fique longe de paredes depois do 6.',
+    'Quando ela der o E, W com o Doom.',
+    'Zhonya contra o all-in dela.',
+    'Troque quando o E dela estiver em recarga.'],
+  janela: 'Com o **E** dela em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Ela é forte no lvl 2–3: guarde a W.' },
+  combo: { seq: 'ela entra com E → W (Doom) → Q → R → R', obs: 'Medo antes do R dela.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s.' },
+
+{ id: 'diana', nome: 'Diana', dd: 'Diana', dif: 1, wr: 55.0, jogos: 776, tipo: 'Lutadora AP',
+  resumo: 'Diana entra com o Q → E (dash) e te puxa com o R. O dash marca ela.',
+  cuidado: [
+    '[Q]: lua crescente; marca você.',
+    '[E]: dash até você (o reset vem se você estiver marcada).',
+    '[R]: puxa todos em volta dela e explode.'],
+  jogar: [
+    'Desvie do Q dela: sem a marca, o E não reseta.',
+    'Quando ela der o E em você, W com o Doom.',
+    'Zhonya contra o R dela.',
+    'Fique longe do time em teamfight: o R dela puxa vários.'],
+  janela: 'Com o **E** dela em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Lvl 3 ela tem o all-in: guarde a W.' },
+  combo: { seq: 'ela entra com E → W (Doom) → Q → R → R', obs: 'Medo antes do R dela.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s.' },
+
+{ id: 'yasuo', nome: 'Yasuo', dd: 'Yasuo', dif: 1, wr: 55.0, jogos: 2512, tipo: 'Lutador AD',
+  resumo: 'Yasuo vive de dash (E). Cada dash perto de você marca ele. A parede de vento bloqueia projéteis.',
+  cuidado: [
+    '[W] (parede de vento): bloqueia projéteis. O seu Q e o primeiro R param nela.*',
+    '[E]: dash em minions e em você.',
+    '[Q3] (tornado): arremessa; com o R, ele te pega no ar.'],
+  jogar: [
+    'Espere a parede de vento antes do Q e do R.',
+    'A W (sua) é área: a parede não bloqueia.',
+    'Quando ele der dash em você, W com o Doom.',
+    'Zhonya contra o R dele.'],
+  janela: 'Com a **parede de vento** em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Ele usa os minions para chegar: fique longe da wave dele.' },
+  combo: { seq: 'parede fora → E → Q → R → R', obs: 'Medo quando ele pular em você.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s.' },
+
+/* ---------- Fácil ---------- */
+{ id: 'zoe', nome: 'Zoe', dd: 'Zoe', dif: 2, wr: 54.4, jogos: 601, tipo: 'Maga de poke',
+  resumo: 'Zoe te pokeia com o Q e te faz dormir com o E. Ela tem pouca vida: com o 6, o R mata.',
+  cuidado: [
+    '[E] (bolha): projétil que te faz **dormir**. Dormindo, o próximo dano é dobrado.',
+    '[Q]: estrela que dá mais dano quanto mais longe viajar.',
+    '[R]: portal curto e volta.'],
+  jogar: [
+    'Fique atrás dos minions contra a bolha.',
+    'Banshee\'s Veil bloqueia a bolha.',
+    'Troque quando a bolha estiver em recarga.',
+    'Ela tem pouca vida: E → Q → R mata.'],
+  janela: 'Com o **E (bolha)** em recarga.',
+  cedo: { seq: 'E → Q', obs: 'Não fique parada na frente dela.' },
+  combo: { seq: 'bolha fora → E → Q → R → R → Ignite', obs: 'Ela foge com o R: dê o seu R antes.' },
+  runas: 'Eletrocutar + Ignite. Banshee\'s Veil.' },
+
+{ id: 'locke', nome: 'Locke', dd: 'Locke', dif: 2, wr: 54.0, jogos: 961, tipo: 'Assassino AP (novo)',
+  resumo: 'Locke é um assassino corpo a corpo que entra com blink e dash. Os dois marcam ele com Gloom.',
+  alerta: '**Campeão novo (26.13).** Valores do kit podem mudar por patch: confirme no cliente.',
+  cuidado: [
+    '[E]: blink e, no próximo auto, dash até você. Abate reseta o E.',
+    '[Q]: pregos que dão lentidão; com 2 acúmulos, a lentidão fica forte.',
+    '[R]: totem com lentidão; marca você e **executa** com pouca vida (~10–12%*).',
+    '[W]: fica mais rápido e com vida temporária que ele recupera.'],
+  jogar: [
+    'Fique longe dos pregos (Q): eles preparam o all-in.',
+    'Quando ele der o E, W com o Doom: medo.',
+    'Saia do totem do R antes de a lentidão pegar.',
+    'Zhonya contra o all-in dele.'],
+  janela: 'Com o **E** dele em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Troque de longe: ele é corpo a corpo.' },
+  combo: { seq: 'ele entra com E → W (Doom) → Q → R → R', obs: 'Não fique com pouca vida perto do R dele.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s.' },
+
+{ id: 'ryze', nome: 'Ryze', dd: 'Ryze', dif: 2, wr: 53.9, jogos: 455, tipo: 'Mago de escala',
+  resumo: 'Ryze é forte em luta longa e escala com mana. Ele não tem dash: troque de longe.',
+  cuidado: [
+    '[W]: **raiz** de ponto e clique.',
+    '[Q]: poke em linha, mais forte com o E.',
+    '[R]: portal que leva o time dele junto.'],
+  jogar: [
+    'Fique fora do alcance da W.',
+    'Troque curto: luta longa é dele.',
+    'Pressione no começo: ele é fraco antes dos itens.',
+    'Avise o time quando ele usar o R para fazer roam.'],
+  janela: 'Com a **W (raiz)** em recarga.',
+  cedo: { seq: 'E → Q', obs: 'Troca curta.' },
+  combo: { seq: 'W dele fora → E → Q → R → R', obs: 'Kill com Ignite.' },
+  runas: 'Eletrocutar + Ignite.' },
+
+{ id: 'fizz', nome: 'Fizz', dd: 'Fizz', dif: 2, wr: 53.8, jogos: 1211, tipo: 'Assassino AP',
+  resumo: 'Fizz entra com o Q (dash) e desvia de tudo com o E. O dash marca ele.',
+  cuidado: [
+    '[E]: fica **intocável** por um instante e pula. Desvia do seu Q e do R.',
+    '[Q]: dash até você.',
+    '[R]: tubarão que te **arremessa**.'],
+  jogar: [
+    'Espere o E dele antes do R.',
+    'Quando ele der o Q em você, W com o Doom.',
+    'Zhonya contra o tubarão.',
+    'O tubarão atravessa minions: desvie andando para o lado.'],
+  janela: 'Com o **E** dele em recarga (~16 s* no lvl 1).',
+  cedo: { seq: 'E → Q → AA', obs: 'Lvl 1–2 ele é fraco: troque.' },
+  combo: { seq: 'E dele fora → E → Q → R → R', obs: 'Com o E dele pronto, ele desvia do R.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s.' },
+
+{ id: 'sion', nome: 'Sion', dd: 'Sion', dif: 2, wr: 53.7, jogos: 108, tipo: 'Tanque',
+  resumo: 'Sion mid tem muita vida e pouco dano. Você ganha a lane, mas não mata fácil.',
+  alerta: '**Só 108 partidas.** Leia a cor com cuidado.',
+  cuidado: [
+    '[Q]: golpe carregado que **arremessa**. Saia da frente.',
+    '[E]: lentidão e menos armadura.',
+    '[R]: corre até o seu time e **arremessa**.'],
+  jogar: [
+    'Desvie do Q carregado.',
+    'Farme e pegue placas: ele não te mata.',
+    'Void Staff ou Liandry\'s se ele ficar muito tanque.*',
+    'Avise o time quando ele usar o R.'],
+  janela: 'Com o **Q** dele em recarga.',
+  cedo: { seq: 'E → Q', obs: 'Sem kill fácil: empurre e faça roam.' },
+  combo: { seq: 'Q dele fora → E → Q → R → R', obs: 'Kill só com o jungler.' },
+  runas: 'Eletrocutar + Teleporte ou Ignite.' },
+
+{ id: 'naafiri', nome: 'Naafiri', dd: 'Naafiri', dif: 2, wr: 53.4, jogos: 193, tipo: 'Assassina AD',
+  resumo: 'Naafiri entra com a W e o E. Os dashes marcam ela, e a sua W acerta os cães em volta.',
+  alerta: '**Só 193 partidas.**',
+  cuidado: [
+    '[Q]: adagas com sangramento.',
+    '[E]: dash até você.',
+    '[W]: ela e os cães avançam até você (dash longo). [R]: mais cães, escudo e velocidade.'],
+  jogar: [
+    'Quando ela der o E, W com o Doom: medo nela e nos cães.',
+    'Zhonya contra o all-in dela.',
+    'Fique atrás dos minions contra o Q.',
+    'Ela é forte depois do 6: guarde a W.'],
+  janela: 'Com o **E** dela em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Ela é fraca antes do 6.' },
+  combo: { seq: 'ela entra → W (Doom) → Q → R → R', obs: 'Medo no meio do all-in dela.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s.' },
+
+{ id: 'taliyah', nome: 'Taliyah', dd: 'Taliyah', dif: 2, wr: 53.4, jogos: 418, tipo: 'Maga de controle',
+  resumo: 'Taliyah te pokeia e te arremessa com E → W. Ela tem pouca vida e fuga só no R.',
+  cuidado: [
+    '[E] → [W]: campo de pedras e um **arremesso** que te joga nelas.',
+    '[Q]: rajada de pedras; mais dano em quem está perto.',
+    '[R]: parede longa para roam e fuga.'],
+  jogar: [
+    'Desvie da W dela (área no chão com atraso).',
+    'Não dê o avanço do R por cima das pedras do E.',
+    'Ela tem pouca vida: E → Q → R mata.',
+    'Avise o time quando ela sumir (roam com o R).'],
+  janela: 'Com a **W** dela em recarga.',
+  cedo: { seq: 'E → Q', obs: 'Troque quando ela gastar a W na wave.' },
+  combo: { seq: 'W dela fora → E → Q → R → R → Ignite', obs: 'Kill com Ignite.' },
+  runas: 'Eletrocutar + Ignite.' },
+
+{ id: 'ahri', nome: 'Ahri', dd: 'Ahri', dif: 2, wr: 53.3, jogos: 2322, tipo: 'Maga de pick',
+  resumo: 'Ahri te encanta com o E e entra com o R (3 dashes). Cada dash perto de você marca ela.',
+  cuidado: [
+    '[E] (charme): projétil que te faz **andar até ela**.',
+    '[Q]: orbe que vai e volta.',
+    '[R]: 3 dashes curtos.'],
+  jogar: [
+    'Fique atrás dos minions contra o charme.',
+    'Quando ela der o R em você, W com o Doom.',
+    'Banshee\'s Veil bloqueia o charme.',
+    'Troque quando o E dela estiver em recarga.'],
+  janela: 'Com o **E (charme)** em recarga.',
+  cedo: { seq: 'E → Q', obs: 'Troque quando ela gastar o Q na wave.' },
+  combo: { seq: 'charme fora → E → Q → R → R', obs: 'Ela foge com o R: guarde o Doom.' },
+  runas: 'Eletrocutar + Ignite. Banshee\'s Veil.' },
+
+{ id: 'talon', nome: 'Talon', dd: 'Talon', dif: 2, wr: 53.3, jogos: 413, tipo: 'Assassino AD',
+  resumo: 'Talon pula paredes (E) e entra com o Q. Os dois marcam ele.',
+  cuidado: [
+    '[Q]: dash até você e golpe.',
+    '[W]: lâminas que vão e voltam com lentidão.',
+    '[R]: fica invisível e mais rápido.'],
+  jogar: [
+    'Quando ele der o Q em você, W com o Doom.',
+    'Zhonya cedo: ele é assassino AD.',
+    'Avise o time quando ele sumir (roam pelas paredes).',
+    'Fique atrás dos minions contra a W.'],
+  janela: 'Com o **Q** dele em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Lvl 2 ele troca W → Q: guarde a sua W.' },
+  combo: { seq: 'ele entra → W (Doom) → Q → R → R', obs: 'Medo no meio do combo dele.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s cedo.' },
+
+{ id: 'lissandra', nome: 'Lissandra', dd: 'Lissandra', dif: 2, wr: 53.2, jogos: 757, tipo: 'Maga de controle',
+  resumo: 'Lissandra te prende com a W e o R. Ela entra com o E (garra), que marca ela.',
+  cuidado: [
+    '[W]: **raiz** em volta dela.',
+    '[E]: garra; na reativação ela se teleporta.',
+    '[R]: te **congela** ou fica imune por um tempo.'],
+  jogar: [
+    'Fique fora do alcance da W.',
+    'Quando ela se teleportar com o E, use a W com o Doom e o Q.',
+    'Banshee\'s Veil contra o R dela.',
+    'Troque quando a W dela estiver em recarga.'],
+  janela: 'Com a **W** dela em recarga.',
+  cedo: { seq: 'E → Q', obs: 'Troque de longe.' },
+  combo: { seq: 'W dela fora → E → Q → R → R', obs: 'Se ela der R nela mesma, espere acabar.' },
+  runas: 'Eletrocutar + Ignite. Banshee\'s Veil.' },
+
+{ id: 'azir', nome: 'Azir', dd: 'Azir', dif: 2, wr: 53.1, jogos: 388, tipo: 'Mago de escala',
+  resumo: 'Azir luta com soldados e foge com o E (dash até um soldado). O dash marca ele.',
+  cuidado: [
+    'Soldados (W): batem em área onde ele mandar.',
+    '[E]: dash até um soldado.',
+    '[R]: parede de soldados que te **empurra**.'],
+  jogar: [
+    'Fique fora do alcance dos soldados.',
+    'Pressione cedo: ele é fraco antes dos itens.',
+    'Quando ele der o E, use o Q (explode a marca).',
+    'Ele tem pouca vida: E → Q → R mata.'],
+  janela: 'Com o **E** dele em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Troque quando os soldados estiverem longe.' },
+  combo: { seq: 'E dele fora → E → Q → R → R → Ignite', obs: 'Sem o E, ele não foge.' },
+  runas: 'Eletrocutar + Ignite.' },
+
+{ id: 'zed', nome: 'Zed', dd: 'Zed', dif: 2, wr: 52.9, jogos: 1665, tipo: 'Assassino AD',
+  resumo: 'Zed entra com as sombras e o R. Você é a resposta: W com o Doom e Zhonya.',
+  cuidado: [
+    '[W] / [R]: sombras; ele troca de lugar com elas.',
+    '[Q]: shurikens de longe.',
+    '[R]: marca você e explode depois de 3 s.'],
+  jogar: [
+    'Quando ele der o R, use o Zhonya na hora em que a marca for explodir.',
+    'W com o Doom quando ele chegar perto.',
+    'Fique atrás dos minions contra o Q.',
+    'A troca com a sombra (W) e o R dele perto de você contam como blink: marcam com Gloom.*',
+    'Plated Steelcaps se ele estiver forte.*'],
+  janela: 'Com a **W** (sombra) dele em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Lvl 3 ele troca W → E → Q: guarde a sua W.' },
+  combo: { seq: 'ele dá R → Zhonya → W (Doom) → Q → R → R', obs: 'Medo depois que ele aparecer atrás de você.' },
+  runas: 'Eletrocutar + Ignite. Zhonya\'s cedo.' },
+
+{ id: 'syndra', nome: 'Syndra', dd: 'Syndra', dif: 2, wr: 52.8, jogos: 1443, tipo: 'Maga de burst',
+  resumo: 'Syndra te pokeia com as esferas e te atordoa com o E. O R é burst de ponto e clique.',
+  cuidado: [
+    '[E]: empurra as esferas; se acertar, **atordoa**.',
+    '[Q]: esferas de poke.',
+    '[R]: lança todas as esferas em você.'],
+  jogar: [
+    'Fique fora da linha das esferas.',
+    'Use a W quando ela der o R: o escudo absorve parte.',
+    'Banshee\'s Veil bloqueia o R.',
+    'Troque quando o E dela estiver em recarga.'],
+  janela: 'Com o **E (stun)** em recarga.',
+  cedo: { seq: 'E → Q', obs: 'Troque quando ela gastar o Q na wave.' },
+  combo: { seq: 'E dela fora → E → Q → R → R → Ignite', obs: 'Ela não tem dash: o R pega.' },
+  runas: 'Eletrocutar + Ignite. Banshee\'s Veil.' },
+
+{ id: 'twistedfate', nome: 'Twisted Fate', dd: 'TwistedFate', dif: 2, wr: 52.7, jogos: 1082, tipo: 'Mago de roam',
+  resumo: 'TF te atordoa com a carta dourada e faz roam com o R. Pressione a wave e siga ele.',
+  cuidado: [
+    '[W] (carta dourada): **stun**.',
+    '[Q]: cartas de poke.',
+    '[R]: teleporta para qualquer lugar do mapa.'],
+  jogar: [
+    'Empurre a wave: ele precisa dela para fazer roam.',
+    'Quando ele usar o R, avise o time e use o seu R para ajudar.',
+    'Troque quando a carta dourada estiver em recarga.',
+    'Ele tem pouca vida: E → Q → R mata.'],
+  janela: 'Com a **carta dourada** em recarga.',
+  cedo: { seq: 'E → Q → AA', obs: 'Ele é fraco no lvl 1–3.' },
+  combo: { seq: 'dourada fora → E → Q → R → R → Ignite', obs: 'Sem o R pronto, ele não foge.' },
+  runas: 'Eletrocutar + Ignite.' }
+);

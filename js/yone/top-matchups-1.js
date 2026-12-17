@@ -1,0 +1,450 @@
+/* Yone TOP: fichas Muito fácil, Fácil e Equilibrada. Win rate: Lolalytics, Emerald+, 26.24, top contra top. */
+window.YONE_TOP_MU = window.YONE_TOP_MU || [];
+window.YONE_TOP_MU.push(
+
+/* ---------- Muito fácil ---------- */
+{ id: 'urgot', nome: 'Urgot', dd: 'Urgot', dif: 1, wr: 65.3, jogos: 124, tipo: 'Lutador de longa luta',
+  alerta: '**Só 124 partidas.** O 65% está inflado: trate como Fácil.',
+  resumo: 'Urgot é lento e não tem fuga. Você entra e sai com o E, e ele não consegue te seguir.',
+  cuidado: [
+    '[E]: avança e te **joga para trás dele**. Depois disso vem o W (metralhadora).',
+    '[W]: muitos tiros curtos com dano constante. Não fique parado na frente dele.',
+    '[R]: abaixo de ~25%* de vida, ele te puxa e executa.'],
+  jogar: [
+    'Desvie do E dele andando para o lado, e troque quando ele errar.',
+    'Troque com E → Q3 e volte antes do W dele te pegar por muito tempo.',
+    'Fique acima de ~25%* de vida perto dele depois do 6.',
+    'Ignite ajuda a fechar a kill: ele não tem fuga.'],
+  janela: 'Com o **E** dele em recarga, ele não tem como te pegar.',
+  cedo: { seq: 'E dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Ele não te segue: a troca com volta é sempre sua.' },
+  combo: { seq: 'E dele fora → E → R → AA → Q → W → AA', obs: 'Kill com Ignite se ele estiver abaixo de ~50%*.' },
+  runas: 'Lethal Tempo + Ignite. Build padrão do top.' },
+
+{ id: 'yasuo', nome: 'Yasuo', dd: 'Yasuo', dif: 1, wr: 57.7, jogos: 362, tipo: 'Lutador AD',
+  resumo: 'O "irmão" do Yone. Tire o escudo do passivo dele, lute longe dos minions e ganhe a luta longa com a W.',
+  cuidado: [
+    '**Escudo do passivo**: aparece quando ele anda. Tire com um auto ou Q antes de entrar.',
+    '[Q3] (tornado): arremessa você. Com o tornado pronto, ele tem engage.',
+    '[R]: depois de um arremesso, ele te pega no ar.'],
+  jogar: [
+    'Longe da wave ele tem só um E (em você). Lute longe dos minions dele.',
+    'A **parede de vento não bloqueia nada do Yone**: você não tem projéteis.',
+    'Use a W quando ele entrar com o tornado.',
+    'Com Exhaust no all-in dele, você ganha a troca.'],
+  janela: 'Com o **tornado (Q3)** dele gasto.',
+  cedo: { seq: 'tire o escudo → E → Q3 → AA → W → AA → Q → E volta', obs: 'Lute longe dos minions dele.' },
+  combo: { seq: 'tornado dele fora → E → R → AA → Q → W → AA', obs: 'Cuidado com o R dele depois de um arremesso do jungler.' },
+  runas: 'Lethal Tempo + Exhaust ou Ignite. Build padrão do top.' },
+
+{ id: 'trundle', nome: 'Trundle', dd: 'Trundle', dif: 1, wr: 57.4, jogos: 101, tipo: 'Lutador',
+  resumo: 'Trundle rouba o seu dano de ataque com o Q e cura no campo da W. Fora do campo, ele perde a troca longa.',
+  alerta: '**Só 101 partidas.** Leia a cor com cuidado.',
+  cuidado: [
+    '[Q]: rouba dano de ataque seu a cada mordida.',
+    '[W]: campo no chão que dá a ele velocidade, velocidade de ataque e mais cura.',
+    '[E]: pilar que corta o seu caminho e te empurra.'],
+  jogar: [
+    'Não lute dentro do campo da W dele: saia e volte quando acabar.',
+    'O pilar (E) corta o seu caminho: dê a volta ou espere ele sumir.',
+    'O seu dano misto e a W por % de vida funcionam bem nele.',
+    'Ignite ou Mortal Reminder cortam a cura dele.'],
+  janela: 'Com o **W** (campo) dele em recarga.',
+  cedo: { seq: 'W dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Fora do campo dele, a luta é sua.' },
+  combo: { seq: 'W dele fora → E → R → AA → Q → W → AA', obs: 'O R dele rouba resistências: luta curta depois do R dele.' },
+  runas: 'Lethal Tempo + Ignite. BotRK primeiro.' },
+
+{ id: 'volibear', nome: 'Volibear', dd: 'Volibear', dif: 1, wr: 57.1, jogos: 301, tipo: 'Lutador',
+  resumo: 'Volibear corre até você com o Q e morde com a W. Ele tem pouca mobilidade: se você sair da primeira investida, ganha.',
+  cuidado: [
+    '[Q]: corre até você e te **atordoa**.',
+    '[W]: mordida; a segunda no mesmo alvo **cura** ele.',
+    '[E]: raio em área que dá escudo a ele se ele estiver dentro.'],
+  jogar: [
+    'Use o E para ir para o lado quando ele vier com o Q.',
+    'Fique fora do raio do E dele.',
+    'A luta longa é sua com BotRK.',
+    'Depois do 6, o R dele desativa a sua torre: não fique sob torre com pouca vida.'],
+  janela: 'Com o **Q** dele em recarga, ele não te pega.',
+  cedo: { seq: 'Q dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Deixe ele usar o Q primeiro.' },
+  combo: { seq: 'Q dele fora → E → R → AA → Q → W → AA', obs: 'Corte a cura dele com Ignite.' },
+  runas: 'Lethal Tempo + Exhaust ou Ignite. BotRK primeiro.' },
+
+{ id: 'shen', nome: 'Shen', dd: 'Shen', dif: 1, wr: 55.4, jogos: 231, tipo: 'Tanque',
+  resumo: 'Shen tem pouco dano e vai para outras lanes com o R. Fique fora da área da W dele, que bloqueia os seus autos.',
+  cuidado: [
+    '[W] (refúgio): área em que **os seus autos não acertam**. Não bata dentro dela.',
+    '[E]: avança e **provoca** você.',
+    '[R]: ele salva um aliado em qualquer lugar do mapa.'],
+  jogar: [
+    'Quando ele colocar a W, saia ou use só habilidades (Q, W, R).',
+    'Desvie do E dele andando para o lado.',
+    'Quando ele usar o R, empurre a wave e pegue placas.',
+    'A W (sua) por % de vida faz muito dano nele.'],
+  janela: 'Com o **E (provocar)** em recarga.',
+  cedo: { seq: 'E dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Sem a W dele, todos os seus autos entram.' },
+  combo: { seq: 'E e W dele fora → E → R → AA → Q → W → AA', obs: 'Ele aguenta muito: o kill vem com o seu jungler.' },
+  runas: 'Lethal Tempo + Teleporte para acompanhar o R dele. BotRK primeiro.' },
+
+{ id: 'drmundo', nome: 'Dr. Mundo', dd: 'DrMundo', dif: 1, wr: 55.3, jogos: 329, tipo: 'Tanque',
+  resumo: 'Mundo cura e escala com vida, mas tem pouco dano no começo. O seu W e a BotRK tiram muito da vida dele.',
+  cuidado: [
+    '[Q] (cutelo): poke e lentidão. Fique atrás dos minions.',
+    '[R]: ele cura muito por alguns segundos. Corte com Ignite.',
+    'Passivo: ele ignora o primeiro CC de tempos em tempos.'],
+  jogar: [
+    'Desvie do cutelo e troque quando ele errar.',
+    'Ignite ou Mortal Reminder no R dele.',
+    'Pressione no começo: ele fica forte com vida.',
+    'Não persiga com o R dele ativo.'],
+  janela: 'Com o **R** dele em recarga.',
+  cedo: { seq: 'E → Q3 → AA → W → AA → Q → E volta', obs: 'Ele é fraco no começo: troque sempre.' },
+  combo: { seq: 'R dele fora → Ignite → E → R → AA → Q → W', obs: 'Com o R dele ativo, ele cura mais do que você bate.' },
+  runas: 'Lethal Tempo + Ignite. BotRK primeiro, Mortal Reminder cedo.' },
+
+{ id: 'tahmkench', nome: 'Tahm Kench', dd: 'TahmKench', dif: 1, wr: 55.2, jogos: 125, tipo: 'Tanque',
+  alerta: '**Só 125 partidas.**',
+  resumo: 'Tahm acumula 3 marcas em você e aí te engole ou atordoa. Troque curto, sem deixar ele bater 3 vezes.',
+  cuidado: [
+    '**Passivo**: 3 golpes dele em você = marca cheia.',
+    '[Q] (língua): lentidão; com a marca cheia, **atordoa**.',
+    '[R]: com a marca cheia, te **engole**. [W]: mergulho que arremessa em área*.'],
+  jogar: [
+    'Troca curta: saia antes do 3º golpe dele.',
+    'Desvie da língua.',
+    'O escudo dele (E) segura o dano: lute depois que ele usar.',
+    'A W por % de vida funciona muito bem nele.'],
+  janela: 'Com o **Q** dele em recarga e sem marcas em você.',
+  cedo: { seq: 'Q dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'A volta do E te tira antes da 3ª marca.' },
+  combo: { seq: 'Q dele fora → E → R → AA → Q → W', obs: 'Ele aguenta muito: kill com o jungler.' },
+  runas: 'Lethal Tempo + Ignite. BotRK primeiro.' },
+
+{ id: 'riven', nome: 'Riven', dd: 'Riven', dif: 1, wr: 55.1, jogos: 205, tipo: 'Lutadora',
+  alerta: '**Verde nos números, mas é lane de mão:** no lvl 1–3 ela ganha a troca curta.',
+  resumo: 'Riven tem combos rápidos e um escudo. Depois que ela gasta os dashes, ela fica parada na sua frente.',
+  cuidado: [
+    '[Q]: 3 avanços; o 3º **arremessa**.',
+    '[W]: **atordoa** em área ao redor dela.',
+    '[E]: dash curto e escudo.'],
+  jogar: [
+    'Fique fora do alcance do W dela.',
+    'Use a W (escudo) no combo dela.',
+    'Espere ela gastar os 3 Qs e o E, e entre.',
+    'Exhaust anula o burst dela.'],
+  janela: 'Com o **E** e os **3 Qs** dela gastos.',
+  cedo: { seq: 'ela gasta os Qs → E → Q3 → AA → W → AA → Q → E volta', obs: 'Lvl 1–3 ela é forte: deixe ela vir.' },
+  combo: { seq: 'ela entra → Exhaust → W → E → R → AA → Q', obs: 'O R2 dela dá mais dano quanto menos vida você tiver: com pouca vida, saia antes.' },
+  runas: 'Lethal Tempo + Exhaust. Death\'s Dance.' },
+
+{ id: 'yorick', nome: 'Yorick', dd: 'Yorick', dif: 1, wr: 55.0, jogos: 329, tipo: 'Split pusher',
+  resumo: 'Yorick luta com os mortos-vivos e a Donzela. Sozinho, ele é fraco: mate os mortos-vivos antes de lutar.',
+  cuidado: [
+    'Mortos-vivos e a **Donzela** (R) batem junto com ele.',
+    '[W]: anel de paredes que te prende. Bata na parede para quebrar.',
+    '[E]: névoa que marca você e manda os mortos-vivos em você.'],
+  jogar: [
+    'Mate os mortos-vivos com a W e o Q3 (área) antes de focar nele.',
+    'Desvie da névoa do E.',
+    'Sem mortos-vivos perto, troque com ele.',
+    'Ele empurra muito: avise o time e não persiga sozinho.'],
+  janela: 'Sem mortos-vivos vivos e com o **E** dele em recarga.',
+  cedo: { seq: 'E dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'A W pega ele e os mortos-vivos juntos.' },
+  combo: { seq: 'Donzela longe → E → R → AA → Q → W', obs: 'Lute longe da Donzela.' },
+  runas: 'Lethal Tempo + Ignite. BotRK primeiro.' },
+
+{ id: 'mordekaiser', nome: 'Mordekaiser', dd: 'Mordekaiser', dif: 1, wr: 54.6, jogos: 370, tipo: 'Lutador AP',
+  resumo: 'Mordekaiser te puxa e luta de perto com dano mágico. Ele é lento: fique fora do Q e do puxão.',
+  cuidado: [
+    '[Q]: martelo com muito dano se acertar só você.',
+    '[E]: puxa você para perto dele.',
+    '[R]: leva você para um 1v1 no reino dele.'],
+  jogar: [
+    'Desvie do E (puxão) andando para o lado.',
+    'Lute perto de minions: o Q dele dá menos dano com mais alvos.',
+    'Wit\'s End é muito bom contra ele.',
+    'No reino (R), use E e W bem: é só você e ele.'],
+  janela: 'Com o **E** dele em recarga.',
+  cedo: { seq: 'E dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Ele é lento: a troca com volta é sua.' },
+  combo: { seq: 'E dele fora → E → R → AA → Q → W → AA', obs: 'Se ele te levar para o reino, lute com tudo.' },
+  runas: 'Lethal Tempo + Ignite. Wit\'s End.' },
+
+{ id: 'illaoi', nome: 'Illaoi', dd: 'Illaoi', dif: 1, wr: 54.6, jogos: 176, tipo: 'Lutadora',
+  alerta: '**Só 176 partidas.**',
+  resumo: 'Illaoi depende do E (puxar o seu espírito) e dos tentáculos. Se você desviar do E, ela não ganha.',
+  cuidado: [
+    '[E]: puxa o seu espírito. Bater nele te machuca e cria tentáculos.',
+    'Tentáculos batem em área: não lute perto deles.',
+    '[R]: cria muitos tentáculos de uma vez.'],
+  jogar: [
+    'Desvie do E: use o Q3 ou o E para o lado.',
+    'Se ela pegar o seu espírito, saia de perto dos tentáculos.',
+    'Lute longe dos tentáculos.',
+    'Depois do R dela, saia e volte quando acabar.'],
+  janela: 'Com o **E** dela em recarga.',
+  cedo: { seq: 'E dela fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Sem o E, ela não tem como te segurar.' },
+  combo: { seq: 'E e R dela fora → E → R → AA → Q → W', obs: 'Nunca dê R no meio dos tentáculos.' },
+  runas: 'Lethal Tempo + Ignite. BotRK primeiro.' },
+
+/* ---------- Fácil ---------- */
+{ id: 'ornn', nome: 'Ornn', dd: 'Ornn', dif: 2, wr: 53.9, jogos: 330, tipo: 'Tanque',
+  resumo: 'Ornn tem pouco dano em lane e escala para o time. Farme, troque com a W e não fique perto de paredes.',
+  cuidado: [
+    '[E]: avança; se bater em parede (ou no pilar do Q), **arremessa**.',
+    '[W]: deixa você frágil; o próximo golpe dele te **arremessa**.',
+    '[R]: carneiro que arremessa no teamfight.'],
+  jogar: [
+    'Fique longe de paredes e do pilar do Q dele.',
+    'A W (sua) por % de vida faz muito dano nele.',
+    'Ele não te mata: pegue placas.',
+    'Lord Dominik\'s no 4º item.'],
+  janela: 'Com o **E** dele em recarga.',
+  cedo: { seq: 'E dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Sem kill fácil: troque e farme.' },
+  combo: { seq: 'E dele fora → E → R → AA → Q → W', obs: 'Kill só com o jungler.' },
+  runas: 'Lethal Tempo (Triumph, Cut Down) + Conditioning/Unflinching. BotRK primeiro.' },
+
+{ id: 'singed', nome: 'Singed', dd: 'Singed', dif: 2, wr: 53.9, jogos: 206, tipo: 'Tanque',
+  resumo: 'Singed corre com o veneno e te joga para trás. Não persiga: deixe ele vir até você.',
+  cuidado: [
+    '[Q]: rastro de veneno. **Nunca persiga atrás dele.**',
+    '[E]: te **arremessa** para trás dele.',
+    '[W]: cola no chão que te impede de usar dash (Q3, E, R).'],
+  jogar: [
+    'Não persiga: o rastro de veneno te mata.',
+    'Fora da cola (W), o Q3 e o E funcionam.',
+    'Farme e pegue placas: ele empurra muito.',
+    'Lute quando ele vier até você.'],
+  janela: 'Com o **E** dele em recarga.',
+  cedo: { seq: 'ele vem → E → Q3 → AA → W → AA → Q → E volta', obs: 'Deixe ele vir até você.' },
+  combo: { seq: 'E dele fora → E → R → AA → Q → W', obs: 'Só use o R se ele estiver vindo, não fugindo.' },
+  runas: 'Lethal Tempo + Ignite. Wit\'s End.' },
+
+{ id: 'nasus', nome: 'Nasus', dd: 'Nasus', dif: 2, wr: 53.8, jogos: 225, tipo: 'Lutador de escala',
+  resumo: 'Nasus é fraco no começo e forte no late. Pressione cedo e não deixe ele farmar o Q.',
+  cuidado: [
+    '[W] (Murchar): **lentidão forte e menos velocidade de ataque**. Contra o Yone, é o pior golpe dele.',
+    '[Q]: fica mais forte a cada abate. No late ele te mata em 2 golpes.',
+    '[E]: área que tira armadura.'],
+  jogar: [
+    'Pressione no lvl 1–5: ele é fraco.',
+    'Quando ele usar a W em você, saia da troca.',
+    'Bata nele quando ele for pegar farm com o Q.',
+    'Feche o jogo antes dos 3 itens dele.'],
+  janela: 'Com a **W (Murchar)** em recarga.',
+  cedo: { seq: 'W dele fora → E → Q3 → AA → W → AA → Q → Ignite', obs: 'Kill no começo se ele estiver abaixo de ~50%*.' },
+  combo: { seq: 'W dele fora → E → R → AA → Q → W', obs: 'Com a W dele em você, a sua velocidade de ataque cai muito.' },
+  runas: 'Lethal Tempo + Ignite. BotRK primeiro.' },
+
+{ id: 'ambessa', nome: 'Ambessa', dd: 'Ambessa', dif: 2, wr: 53.2, jogos: 380, tipo: 'Lutadora',
+  resumo: 'Ambessa encadeia dashes curtos e bloqueia golpes com a W. Espere ela gastar os dashes e lute.',
+  cuidado: [
+    'Cada habilidade dela vem com um **dash curto**: ela gruda em você.',
+    '[W]: bloqueia o dano e revida.',
+    '[R]: vai até você e te **trava**.'],
+  jogar: [
+    'Não bata na W dela: espere o bloqueio acabar.',
+    'Use a W (escudo) no all-in dela.',
+    'Exhaust no combo dela.',
+    'A luta longa é sua com BotRK.'],
+  janela: 'Com a **W** (bloqueio) dela em recarga.',
+  cedo: { seq: 'W dela fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Troque depois que ela gastar o bloqueio.' },
+  combo: { seq: 'ela usa o R → Exhaust → W → E → R → AA → Q', obs: 'Deixe ela entrar primeiro.' },
+  runas: 'Lethal Tempo + Exhaust. Death\'s Dance.' },
+
+{ id: 'rumble', nome: 'Rumble', dd: 'Rumble', dif: 2, wr: 52.8, jogos: 142, tipo: 'Lutador AP',
+  resumo: 'Rumble queima você de perto com o lança-chamas. Fique fora do cone do Q e lute quando ele superaquecer.',
+  alerta: '**Só 142 partidas.** Leia a cor com cuidado.',
+  cuidado: [
+    '[Q]: lança-chamas em cone na frente dele.',
+    '[E]: arpões que dão **lentidão**.',
+    '[R]: faixa de fogo no chão. Saia dela.'],
+  jogar: [
+    'Fique atrás ou ao lado dele, fora do cone do Q.',
+    'Quando ele superaquecer (barra cheia), ele fica sem habilidades: entre.',
+    'Wit\'s End é muito bom contra ele.',
+    'Desvie dos arpões.'],
+  janela: 'Com ele **superaquecido** ou com o Q em recarga.',
+  cedo: { seq: 'Q dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Não lute na frente do lança-chamas.' },
+  combo: { seq: 'superaquecido → E → R → AA → Q → W', obs: 'Saia do fogo do R dele.' },
+  runas: 'Lethal Tempo + Exhaust. Wit\'s End.' },
+
+{ id: 'gwen', nome: 'Gwen', dd: 'Gwen', dif: 2, wr: 52.8, jogos: 199, tipo: 'Lutadora AP',
+  resumo: 'Gwen fica protegida dentro da névoa (W) contra quem está fora dela. Entre na névoa para lutar.',
+  alerta: '**Só 199 partidas.**',
+  cuidado: [
+    '[W] (névoa): quem está **fora** dela não acerta a Gwen. Entre na névoa para bater.',
+    '[Q]: o centro do corte dá dano verdadeiro.',
+    '[R]: agulhas que dão lentidão.'],
+  jogar: [
+    'Quando ela usar a névoa, entre nela (Q3 ou E) ou saia da luta.',
+    'Fique fora do centro do Q dela.',
+    'Wit\'s End é muito bom contra ela.',
+    'Exhaust no all-in dela.'],
+  janela: 'Com a **W** (névoa) dela em recarga.',
+  cedo: { seq: 'névoa fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Com a névoa pronta, troque curto.' },
+  combo: { seq: 'névoa fora → E → R → AA → Q → W', obs: 'Se ela usar a névoa, lute dentro dela.' },
+  runas: 'Lethal Tempo + Exhaust. Wit\'s End.' },
+
+/* ---------- Equilibrada ---------- */
+{ id: 'darius', nome: 'Darius', dd: 'Darius', dif: 3, wr: 52.4, jogos: 490, tipo: 'Lutador',
+  resumo: 'Darius ganha a luta parada com 5 marcas de sangramento. Você ganha se não ficar parado e não levar o puxão.',
+  cuidado: [
+    '**Passivo**: sangramento acumula até 5; com 5, ele fica muito mais forte.',
+    '[Q]: a **borda** do machado dá mais dano e cura ele. Fique **colado** ou longe.',
+    '[E]: **puxa** você para perto.',
+    '[R]: execute que reseta se ele matar.'],
+  jogar: [
+    'Fique colado nele (dentro do Q) ou fora do alcance, nunca na borda.',
+    'Saia da luta antes das 5 marcas: use a volta do E.',
+    'Desvie do puxão (E) e troque quando ele errar.',
+    'Exhaust no all-in dele.'],
+  janela: 'Com o **E** (puxão) em recarga.',
+  cedo: { seq: 'E dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Nunca lute parado: a volta do E tira você das marcas.' },
+  combo: { seq: 'E dele fora → E → R → AA → Q → W', obs: 'Fique acima do limite do R dele.' },
+  runas: 'Lethal Tempo + Exhaust. Plated Steelcaps. Death\'s Dance.' },
+
+{ id: 'garen', nome: 'Garen', dd: 'Garen', dif: 3, wr: 52.4, jogos: 492, tipo: 'Lutador',
+  resumo: 'Garen silencia com o Q e gira com o E. Troque quando o Q dele estiver em recarga.',
+  cuidado: [
+    '[Q]: velocidade e **silêncio**. Silenciado, você não usa nenhuma habilidade.',
+    '[E]: gira e dá dano em área.',
+    '[R]: execute de dano verdadeiro.'],
+  jogar: [
+    'Espere ele usar o Q e entre.',
+    'Saia do giro do E com o E ou o Q3.',
+    'Ele cura fora de combate: troque com frequência.',
+    'Fique acima do limite do R dele.'],
+  janela: 'Com o **Q** (silêncio) em recarga.',
+  cedo: { seq: 'Q dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Com o Q dele pronto, não entre.' },
+  combo: { seq: 'Q dele fora → E → R → AA → Q → W', obs: 'Ignite corta a cura dele.' },
+  runas: 'Lethal Tempo + Ignite. BotRK primeiro.' },
+
+{ id: 'vladimir', nome: 'Vladimir', dd: 'Vladimir', dif: 3, wr: 52.4, jogos: 103, tipo: 'Mago de escala',
+  resumo: 'Vladimir é fraco no começo, cura muito e desvia de tudo com a poça. Pressione cedo.',
+  alerta: '**Só 103 partidas.**',
+  cuidado: [
+    '[W] (poça): fica **intocável**. Desvia do Q3 e do R.',
+    '[Q]: cura e dano.',
+    '[R]: aumenta o dano que você leva.'],
+  jogar: [
+    'Pressione no lvl 1–5.',
+    'Espere a poça antes do Q3 e do R.',
+    'Ignite e Mortal Reminder cortam a cura.',
+    'Feche o jogo cedo.'],
+  janela: 'A **poça (W)** tem recarga longa.',
+  cedo: { seq: 'poça fora → E → Q3 → AA → W → AA → Q → Ignite', obs: 'Troque sempre no começo.' },
+  combo: { seq: 'poça fora → Ignite → E → R → AA → Q → W', obs: 'Com a poça pronta, ele desvia do R.' },
+  runas: 'Lethal Tempo + Ignite. Wit\'s End, Mortal Reminder.' },
+
+{ id: 'chogath', nome: 'Cho\'Gath', dd: 'Chogath', dif: 3, wr: 51.8, jogos: 197, tipo: 'Tanque',
+  alerta: '**Só 197 partidas.**',
+  resumo: 'Cho\'Gath tem arremesso, silêncio e um execute. Você ganha a troca se desviar do Q.',
+  cuidado: [
+    '[Q]: **arremesso** em área com atraso. Desvie andando.',
+    '[W]: **silêncio** em cone.',
+    '[R]: mordida de dano verdadeiro alto*.'],
+  jogar: [
+    'Desvie do Q e entre logo depois.',
+    'Não fique na frente dele (cone da W).',
+    'A W (sua) por % de vida funciona bem nele.',
+    'Com pouca vida, não fique perto dele: o R é dano verdadeiro.'],
+  janela: 'Com o **Q** e a **W** dele em recarga.',
+  cedo: { seq: 'Q dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Troca curta.' },
+  combo: { seq: 'Q e W dele fora → E → R → AA → Q → W', obs: 'Ele aguenta muito: kill com o jungler.' },
+  runas: 'Lethal Tempo + Ignite. BotRK primeiro.' },
+
+{ id: 'gnar', nome: 'Gnar', dd: 'Gnar', dif: 3, wr: 51.7, jogos: 294, tipo: 'Lutador de longe',
+  resumo: 'Gnar pequeno te bate de longe; Gnar grande tem CC em área. Entre quando ele estiver pequeno e com pouca raiva.',
+  cuidado: [
+    '**Pequeno**: ataca de longe e foge pulando (E).',
+    '**Grande** (barra de raiva cheia): arremessa e atordoa em área.',
+    '[R] (grande): te **atordoa** se você bater em parede.'],
+  jogar: [
+    'Olhe a barra de raiva: com ela quase cheia, saia.',
+    'Entre quando ele estiver pequeno, com pouca raiva e sem o E.',
+    'Longe de paredes quando ele estiver grande.',
+    'Ele kita: use o E para alcançar.'],
+  janela: '**Pequeno**, com pouca raiva e com o E em recarga.',
+  cedo: { seq: 'E dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Com a raiva quase cheia, não entre.' },
+  combo: { seq: 'pequeno e sem raiva → E → R → AA → Q → W', obs: 'Grande, ele te prende na parede com o R.' },
+  runas: 'Lethal Tempo + Exhaust. Fleet Footwork se ele te pokear demais.' },
+
+{ id: 'aatrox', nome: 'Aatrox', dd: 'Aatrox', dif: 3, wr: 50.4, jogos: 756, tipo: 'Lutador',
+  resumo: 'Aatrox cura muito e arremessa com a ponta do Q. Desvie das pontas e corte a cura.',
+  cuidado: [
+    '[Q]: 3 golpes; a **ponta** de cada um arremessa e dá mais dano.',
+    '[W]: corrente que te **puxa** se você não sair da área.',
+    '[R]: mais dano, mais cura e mais velocidade.'],
+  jogar: [
+    'Fique colado nele ou fora do alcance: a ponta do Q é o perigo.',
+    'Saia da corrente (W) antes de ela puxar.',
+    'Ignite e Mortal Reminder cortam a cura dele.',
+    'Lute quando o R dele estiver em recarga.'],
+  janela: 'Com os **3 Qs** dele em recarga.',
+  cedo: { seq: 'Qs dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'A volta do E pode te tirar da ponta do 3º Q*.' },
+  combo: { seq: 'R dele fora → Ignite → E → R → AA → Q → W', obs: 'Com o R dele ativo, ele cura demais.' },
+  runas: 'Lethal Tempo + Ignite. BotRK primeiro, Mortal Reminder.' },
+
+{ id: 'sion', nome: 'Sion', dd: 'Sion', dif: 3, wr: 50.4, jogos: 399, tipo: 'Tanque',
+  resumo: 'Sion tem muito CC e vida, mas pouco dano. Desvie do Q carregado e use a W por % de vida.',
+  cuidado: [
+    '[Q]: golpe carregado que **arremessa** se estiver cheio. Saia da frente.',
+    '[E]: **lentidão** e menos armadura.',
+    '[W]: escudo que explode.'],
+  jogar: [
+    'Não fique na frente do Q carregado.',
+    'A W (sua) por % de vida faz muito dano nele.',
+    'Ele não te mata: farme e pegue placas.',
+    'Lord Dominik\'s no 4º item.'],
+  janela: 'Com o **Q** dele em recarga.',
+  cedo: { seq: 'Q dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Sem kill fácil.' },
+  combo: { seq: 'Q dele fora → E → R → AA → Q → W', obs: 'Kill com o jungler.' },
+  runas: 'Lethal Tempo (Triumph, Cut Down). BotRK primeiro.' },
+
+{ id: 'kled', nome: 'Kled', dd: 'Kled', dif: 3, wr: 50.4, jogos: 143, tipo: 'Lutador',
+  resumo: 'Kled é forte montado e fraco a pé. Lute quando ele cair do Skaarl.',
+  alerta: '**Só 143 partidas.**',
+  cuidado: [
+    '[Q] (armadilha): te prende e te **puxa**.',
+    '[E]: dash; o segundo vai até você.',
+    'Desmontado, ele recupera a montaria com coragem.'],
+  jogar: [
+    'Desvie da armadilha (Q).',
+    'Quando ele cair do Skaarl, entre com tudo.',
+    'Exhaust no all-in dele.',
+    'O R dele é engage de longe: avise o time.'],
+  janela: '**Desmontado**, ou com o Q em recarga.',
+  cedo: { seq: 'Q dele fora → E → Q3 → AA → W → AA → Q → E volta', obs: 'Desmontado, ele é fraco.' },
+  combo: { seq: 'desmontado → E → R → AA → Q → W', obs: 'Mate ele antes de remontar.' },
+  runas: 'Lethal Tempo + Exhaust.' },
+
+{ id: 'irelia', nome: 'Irelia', dd: 'Irelia', dif: 3, wr: 50.2, jogos: 412, tipo: 'Lutadora',
+  resumo: 'Irelia salta nos minions e tem stun. Ganha quem acertar o CC primeiro e lutar com o passivo carregado.',
+  cuidado: [
+    '[Q]: salta em você e nos minions com pouca vida.',
+    '[E]: **stun** entre as duas lâminas.',
+    '[W]: reduz o dano que ela toma.'],
+  jogar: [
+    'Não lute quando ela tiver o passivo cheio.',
+    'Desvie das lâminas do E.',
+    'Lute longe de minions com pouca vida.',
+    'Use a W no all-in dela.'],
+  janela: 'Com o **E (stun)** em recarga (~16 s*).',
+  cedo: { seq: 'E dela fora → Q → AA → W → AA', obs: 'Exhaust no all-in dela ganha a luta.' },
+  combo: { seq: 'E dela fora → E → R → AA → Q → W', obs: 'Espere o E dela antes do seu R.' },
+  runas: 'Lethal Tempo + Exhaust. Plated Steelcaps. Death\'s Dance.' },
+
+{ id: 'teemo', nome: 'Teemo', dd: 'Teemo', dif: 3, wr: 50.0, jogos: 238, tipo: 'Atirador AP',
+  resumo: 'Teemo te cega e te bate de longe. Cego, os seus autos erram; as habilidades ainda acertam.',
+  cuidado: [
+    '[Q] (dardo): te **cega**. Os seus autos erram por alguns segundos.',
+    'Cogumelos (R) no chão: lentidão e dano.',
+    '[W]: velocidade para fugir.'],
+  jogar: [
+    'Cego, use só Q, W e R: elas acertam.',
+    'Espere o dardo (Q) sair e entre com Q3.',
+    'Compre Control Ward e Oracle para os cogumelos.',
+    'Shieldbow primeiro funciona bem: ele tem pouca vida.'],
+  janela: 'Com o **Q** (cegar) em recarga.',
+  cedo: { seq: 'Q dele fora → E → Q3 → AA → W → AA → Q', obs: 'Com o Q dele pronto, ele cega a sua troca.' },
+  combo: { seq: 'Q dele fora → E → R → AA → Q → W', obs: 'Ele foge rápido com a W: use o R antes.' },
+  runas: 'Fleet Footwork ou Lethal Tempo. Ordem do mid (Shieldbow primeiro).' }
+);
